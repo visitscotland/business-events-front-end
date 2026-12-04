@@ -70,7 +70,7 @@
     "vue": "3.5.46",
     "@vue/compiler-core": "3.5.42",
     "@vue/compiler-dom": "3.5.42",
-    "@vue/compiler-sfc": "3.5.45",
+    "@vue/compiler-sfc": "3.5.46",
     "@vue/compiler-ssr": "3.5.42",
     "@vue/reactivity": "3.5.42",
     "@vue/runtime-core": "3.5.42",
@@ -80,7 +80,8 @@
     "vue-router": "5.3.1",
     "eslint-plugin-regexp": "3.1.1",
     "node-gyp": "12.4.0",
-    "node-forge@npm:^1.4.0": "1.4.3"
+    "node-forge@npm:^1.4.0": "1.4.4",
+    "terser@npm:^5.49.2": "5.51.3"
   },
   "engines": {
     "node": "24.4.1"
