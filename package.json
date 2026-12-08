@@ -82,7 +82,8 @@
     "node-gyp": "12.4.0",
     "node-forge@npm:^1.4.0": "1.4.4",
     "cross-spawn@npm:^7.0.6": "7.1.1",
-    "terser@npm:^5.49.2": "5.51.3"
+    "terser@npm:^5.49.2": "5.51.3",
+    "tar": "^8.0.0"
   },
   "engines": {
     "node": "24.4.1"
