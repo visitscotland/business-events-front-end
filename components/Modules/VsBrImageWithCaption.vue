@@ -1,6 +1,8 @@
 <template>
     <!-- TODO - latitude, longitude, toggle-button-text, play-button-text -->
     <VsImageWithCaption
+        :cookies-loaded="cookiesLoaded"
+        :cookies-allowed="cookiesAllowed"
         :variant="variant"
         :is-hero-image="isHero"
         :mobile-overlap="mobileOverlap"
@@ -82,6 +84,8 @@
 </template>
 
 <script lang="ts" setup>
+import useVerifyCookies from '~/composables/useVerifyCookies.ts';
+import cookieValues from '~/utls/required-cookies-data.ts';
 /* eslint no-undef: 0 */
 
 import { toRefs, inject } from 'vue';
@@ -97,6 +101,8 @@ import {
 } from '@visitscotland/component-library/components';
 
 import useConfigStore from '~/stores/configStore.ts';
+
+const { cookiesLoaded, cookiesAllowed } = useVerifyCookies(cookieValues.youtube);
 
 const configStore = useConfigStore();
 
