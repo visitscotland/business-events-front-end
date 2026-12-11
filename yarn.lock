@@ -3113,9 +3113,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@visitscotland/component-library@npm:5.87.1":
-  version: 5.87.1
-  resolution: "@visitscotland/component-library@npm:5.87.1"
+"@visitscotland/component-library@npm:5.87.2":
+  version: 5.87.2
+  resolution: "@visitscotland/component-library@npm:5.87.2"
   dependencies:
     "@floating-ui/dom": "npm:^1.7.6"
     "@googlemaps/js-api-loader": "npm:^2.0.1"
@@ -3143,7 +3143,7 @@ __metadata:
   dependenciesMeta:
     husky:
       built: true
-  checksum: 10c0/50a1c4f4278956dd9faa9df52abb92e0e7de14f5271173354b319eaddc1ae937632b00f53ff71e23d48de95c1e84d35d46848a4c51c3691e54e08346f7998e00
+  checksum: 10c0/ca34ff880ad2458e8632878eecf9524b65bd2f01820ecf9bc79cd3c0a80b6d876b9704d0672a2eab41ec1064f97684e4fc4afa561d4545d0aeae6ebb2ae852d7
   languageName: node
   linkType: hard
 
@@ -9312,7 +9312,7 @@ __metadata:
     "@nuxt/eslint-config": "npm:^1.17.0"
     "@pinia/nuxt": "npm:^1.0.2"
     "@playwright/test": "npm:1.65.2"
-    "@visitscotland/component-library": "npm:5.87.1"
+    "@visitscotland/component-library": "npm:5.87.2"
     "@vue/devtools-api": "npm:^8.1.5"
     aws-rum-web: "npm:3.2.1"
     axios: "npm:^1.22.0"
