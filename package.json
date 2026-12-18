@@ -70,8 +70,8 @@
     "vue": "3.5.47",
     "@vue/compiler-core": "3.5.42",
     "@vue/compiler-dom": "3.5.42",
-    "@vue/compiler-sfc": "3.5.45",
-    "@vue/compiler-ssr": "3.5.42",
+    "@vue/compiler-sfc": "3.5.47",
+    "@vue/compiler-ssr": "3.5.45",
     "@vue/reactivity": "3.5.42",
     "@vue/runtime-core": "3.5.42",
     "@vue/runtime-dom": "3.5.42",
@@ -83,7 +83,18 @@
     "node-forge@npm:^1.4.0": "1.4.4",
     "cross-spawn@npm:^7.0.6": "7.1.1",
     "terser@npm:^5.49.2": "5.51.3",
-    "tar": "^8.0.0"
+    "tar": "^8.0.0",
+    "semver@npm:^6.3.1": "6.3.2",
+    "semver@npm:^7.5.3": "7.8.6",
+    "semver@npm:^7.7.3": "7.8.6",
+    "semver@npm:^6.0.0": "6.3.2",
+    "semver@npm:^7.7.2": "7.8.6",
+    "semver@npm:^7.8.5": "7.8.6",
+    "semver@npm:^7.3.5": "7.8.6",
+    "semver@npm:2 || 3 || 4 || 5": "5.7.3",
+    "semver@npm:^7.3.4": "7.8.6",
+    "semver@npm:^7.1.1": "7.8.6",
+    "semver@npm:^7.6.3": "7.8.6"
   },
   "engines": {
     "node": "24.4.1"
