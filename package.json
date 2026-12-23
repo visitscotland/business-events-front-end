@@ -75,9 +75,9 @@
     "@vue/reactivity": "3.5.42",
     "@vue/runtime-core": "3.5.42",
     "@vue/runtime-dom": "3.5.42",
-    "@vue/server-renderer": "3.5.45",
+    "@vue/server-renderer": "3.5.47",
     "@vue/shared": "3.5.42",
-    "vue-router": "5.3.1",
+    "vue-router": "5.5.3",
     "eslint-plugin-regexp": "3.1.1",
     "node-gyp": "12.4.0",
     "node-forge@npm:^1.4.0": "1.4.4",
@@ -94,7 +94,8 @@
     "semver@npm:2 || 3 || 4 || 5": "5.7.3",
     "semver@npm:^7.3.4": "7.8.6",
     "semver@npm:^7.1.1": "7.8.6",
-    "semver@npm:^7.6.3": "7.8.6"
+    "semver@npm:^7.6.3": "7.8.6",
+    "es-toolkit@npm:^1.46.0": "1.53.1"
   },
   "engines": {
     "node": "24.4.1"
