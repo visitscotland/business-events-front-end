@@ -1719,7 +1719,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nuxt/kit@npm:4.7.1":
+"@nuxt/kit@npm:4.7.1, @nuxt/kit@npm:^4.7.1":
   version: 4.7.1
   resolution: "@nuxt/kit@npm:4.7.1"
   dependencies:
@@ -1773,7 +1773,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nuxt/kit@npm:^4.0.0, @nuxt/kit@npm:^4.6.0":
+"@nuxt/kit@npm:^4.0.0":
   version: 4.6.3
   resolution: "@nuxt/kit@npm:4.6.3"
   dependencies:
@@ -2240,14 +2240,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@pinia/nuxt@npm:^1.0.2":
-  version: 1.0.3
-  resolution: "@pinia/nuxt@npm:1.0.3"
+"@pinia/nuxt@npm:^1.0.4":
+  version: 1.0.4
+  resolution: "@pinia/nuxt@npm:1.0.4"
   dependencies:
-    "@nuxt/kit": "npm:^4.6.0"
+    "@nuxt/kit": "npm:^4.7.1"
   peerDependencies:
-    pinia: ^4.1.0
-  checksum: 10c0/f07aefbb9d327bbf2387ee7d1f16299e305f78643d32fb42004a4a25481a53c5293dde352ccec87f004230541f19595e97f052b2cf6f62e5b83d42d6a5dc1925
+    pinia: ^4.1.1
+  checksum: 10c0/c4eb8b37ffb0e5cb5b47919335cafcda075c385b0d7f89bdb2fa8e609851df9e67bca72d9a2edba660f98d7eef3b27c3726dd2b5373ce80fb394734008eb6aad
   languageName: node
   linkType: hard
 
@@ -9404,7 +9404,7 @@ __metadata:
     "@bloomreach/spa-sdk": "npm:^28.2.0"
     "@bloomreach/vue3-sdk": "npm:^22.0.5"
     "@nuxt/eslint-config": "npm:^1.17.0"
-    "@pinia/nuxt": "npm:^1.0.2"
+    "@pinia/nuxt": "npm:^1.0.4"
     "@playwright/test": "npm:1.66.0"
     "@visitscotland/component-library": "npm:5.90.0"
     "@vue/devtools-api": "npm:^8.1.5"
