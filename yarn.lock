@@ -9434,7 +9434,7 @@ __metadata:
     semver: "npm:7.8.6"
     standard-version: "npm:^9.5.0"
     typescript: "npm:^5.6.3"
-    vue: "npm:3.5.47"
+    vue: "npm:3.5.48"
     yaml: "npm:2.9.1"
   languageName: unknown
   linkType: soft
@@ -12955,21 +12955,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vue@npm:3.5.47":
-  version: 3.5.47
-  resolution: "vue@npm:3.5.47"
+"vue@npm:3.5.48":
+  version: 3.5.48
+  resolution: "vue@npm:3.5.48"
   dependencies:
-    "@vue/compiler-dom": "npm:3.5.47"
-    "@vue/compiler-sfc": "npm:3.5.47"
-    "@vue/runtime-dom": "npm:3.5.47"
-    "@vue/server-renderer": "npm:3.5.47"
-    "@vue/shared": "npm:3.5.47"
+    "@vue/compiler-dom": "npm:3.5.48"
+    "@vue/compiler-sfc": "npm:3.5.48"
+    "@vue/runtime-dom": "npm:3.5.48"
+    "@vue/server-renderer": "npm:3.5.48"
+    "@vue/shared": "npm:3.5.48"
   peerDependencies:
     typescript: "*"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10c0/ff7500ff88f2300b0efef5f7a5d0205c959b1155a9ad69152eb67095874590a0ebd68c4b2a562922308288255c4aea302e385788990b7f81b55551eae766ac9f
+  checksum: 10c0/017f00c165944d60b646616093f126685f20bb58b1e6ce7d444111256a04b5a0b79fe59145e7cb674cdac151689f908d48e1d81fbc4709cff5a5a884a10f3904
   languageName: node
   linkType: hard
 
