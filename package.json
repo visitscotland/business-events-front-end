@@ -94,7 +94,10 @@
     "semver@npm:2 || 3 || 4 || 5": "5.7.3",
     "semver@npm:^7.3.4": "7.8.6",
     "semver@npm:^7.1.1": "7.8.6",
-    "semver@npm:^7.6.3": "7.8.6"
+    "semver@npm:^7.6.3": "7.8.6",
+    "axios@npm:^1.4.0": "1.22.0",
+    "es-toolkit@npm:^1.46.0": "1.53.1",
+    "postcss-selector-parser@npm:^7.1.4": "7.1.8"
   },
   "engines": {
     "node": "24.4.1"
